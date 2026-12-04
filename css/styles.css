@@ -207,3 +207,54 @@ footer .footer-list {
     margin: 0;
   }
 }
+.acciones-carrito {
+  display: flex;
+  justify-content: center;
+  margin: 2rem 0;
+}
+
+.btn-vaciar-carrito {
+  background-color: #5fafa5;
+  color: white;
+  font-size: 1.4rem;
+  padding: 1rem 2rem;
+}
+
+.header-nav .icono-carrito {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-nav .icono-carrito #contador-carrito {
+  position: absolute;
+  top: 2rem;
+  right: 2rem;
+  transform: translate(50%, -50%);
+  background-color: #5fafa5;
+  color: white;
+  font-size: 1.2rem;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+}
+.card .btn {
+  background-color: #5fafa5;
+  color: white;
+  font-size: 1.3rem;
+  font-weight: 600;
+  padding: 0.9rem 2rem;
+  border-radius: 0.8rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.card .btn:hover {
+  background-color: #478f85;
+}

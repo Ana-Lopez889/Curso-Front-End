@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1",
+    "nombre": "Estetoscopio",
+    "descripcion": "Simple Adulto",
+    "precio": 18900,
+    "img": "img/stethoscope_PNG15.png"
+  },
+  {
+    "id": "2",
+    "nombre": "Tensiometro Digital",
+    "descripcion": "Automatico",
+    "precio": 24900,
+    "img": "img/Tensiometro Digital.jpg"
+  },
+  {
+    "id": "3",
+    "nombre": "Barbijos Quirúrgicos",
+    "descripcion": "Caja por 50 unidades",
+    "precio": 8900,
+    "img": "img/barbijo-celeste.jpg"
+  },
+  {
+    "id": "4",
+    "nombre": "Jeringas descartables",
+    "descripcion": "Caja por 100 unidades",
+    "precio": 9500,
+    "img": "img/jeringa-10cc-descartable-jeringa-10cc-descartable.jpg"
+  },
+  {
+    "id": "5",
+    "nombre": "Guantes de Nitrilo",
+    "descripcion": "Caja po 100 unidades",
+    "precio": 12500,
+    "img": "img/guante-latex-descartable-768x768.jpg"
+  },
+  {
+    "id": "6",
+    "nombre": "Gasas Estériles",
+    "descripcion": "Pack por 10 sobres",
+    "precio": 6800,
+    "img": "img/GASA-ESTERIL-1024x568.jpeg"
+  }
+]
