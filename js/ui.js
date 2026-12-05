@@ -1,7 +1,13 @@
 export const actualizarContador = (carrito) => {
   const contador = document.getElementById("contador-carrito");
   if (contador) {
-    contador.textContent = carrito.length;
+    if (carrito.length > 0) {
+      contador.textContent = carrito.length;
+      contador.style.display = "flex";
+    } else {
+      contador.textContent = "";
+      contador.style.display = "none";
+    }
   }
 };
 
