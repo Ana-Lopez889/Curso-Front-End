@@ -4,7 +4,7 @@ import { actualizarContador } from "./ui.js";
 
 const renderizarProductos = () => {
   const contenedor = document.getElementById("contenedor-tarjetas");
-  fetch("../data/productos.json")
+  fetch("./data/productos.json")
     .then((response) => response.json())
     .then((data) => {
       data.forEach((producto) => {
@@ -12,7 +12,7 @@ const renderizarProductos = () => {
         tarjeta.classList.add("card", "text-dark");
 
         const img = document.createElement("img");
-        img.src = `../${producto.img}`;
+        img.src = `./${producto.img}`;
         img.alt = producto.nombre;
 
         const titulo = document.createElement("h3");
